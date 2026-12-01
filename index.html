@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guian Latoza's ICT student portfolio featuring the Trailynk hiking app capstone project.">
+  <title>Guian Latoza | ICT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    .project-feature { display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap:28px; align-items:start; margin-top:28px; }
+    .project-preview { width:100%; max-height:620px; object-fit:contain; object-position:center; background:#eaf2fb; border:1px solid var(--line); border-radius:14px; }
+    .project-info { background:#fff; border:1px solid var(--line); border-radius:14px; padding:26px; box-shadow:var(--shadow); }
+    .project-info h3 { color:var(--navy); margin:0 0 12px; }
+    .feature-list { padding-left:20px; margin:12px 0 20px; }
+    .feature-list li { margin:8px 0; }
+    .project-meta { color:var(--muted); font-size:.92rem; margin:8px 0; }
+    .project-label { display:inline-block; background:var(--sky); color:var(--blue); border-radius:20px; padding:5px 12px; font-size:.78rem; font-weight:700; margin-bottom:12px; }
+    @media(max-width:760px) { .project-feature { grid-template-columns:1fr; } .project-preview { max-height:520px; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">GL<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>I'm <span>Guian Latoza</span></h1>
+        <h2>4th Year ICT Student</h2>
+        <p class="intro">I am an Information and Communications Technology student at West Visayas State University – Lambunao Campus. I enjoy learning programming and exploring how technology can be used to create helpful solutions.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Project</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art profile-photo-wrap">
+        <img class="profile-photo" src="assets/guian-profile.jpg" alt="Guian Latoza profile photo">
+        <p>GUIAN LATOZA · 4TH YEAR ICT STUDENT</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <p>I am Guian Latoza, a 4th Year Information and Communications Technology student at West Visayas State University – Lambunao Campus. My studies have helped me build knowledge in programming and information technology. I continue to improve by practicing, learning new tools, and taking part in academic projects.</p>
+        <p>My goal is to strengthen my technical skills and contribute to developing useful and user-friendly technology solutions.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skill-grid">
+        <article class="skill-card"><h3>Programming Languages</h3><div class="tags"><span>PHP</span><span>Python</span></div></article>
+        <article class="skill-card"><h3>Web Development</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><h3>Tools & Technologies</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>XAMPP</span></div></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <p class="eyebrow">CAPSTONE PROJECT</p>
+        <h2 class="section-title">Featured Project</h2>
+        <div class="project-feature">
+          <img class="project-preview" src="assets/trailynk-preview.jpg" alt="Screenshot of the Trailynk hiking app map interface">
+          <article class="project-info">
+            <span class="project-label">Mobile-Based Hiking Application</span>
+            <h3>Trailynk</h3>
+            <p><strong>Mobile-Based Hiking App with Joiner Features and Real-Time Navigation</strong></p>
+            <p>Trailynk is a proposed mobile-based hiking application designed to help hikers discover trails, connect with other hiking enthusiasts, and navigate during outdoor adventures. It aims to make hiking more organized and convenient through map-based trail exploration, group joining, and location-based navigation.</p>
+            <h3>Key Features</h3>
+            <ul class="feature-list">
+              <li><strong>Explore Hiking Trails:</strong> Browse hiking destinations and view trail locations on an interactive map.</li>
+              <li><strong>Joiner Feature:</strong> Find hiking activities and join groups that are planning a trip.</li>
+              <li><strong>Create Hiking Groups:</strong> Organize a hike, post its details, and invite other interested hikers.</li>
+              <li><strong>Real-Time Navigation:</strong> Use GPS and the device's current location to help follow the hiking route.</li>
+              <li><strong>Trail Information:</strong> Check trail descriptions, difficulty levels, and estimated hiking duration.</li>
+              <li><strong>Hiker Location Sharing:</strong> Support group coordination by allowing members to share their location during a hike.</li>
+            </ul>
+            <p class="project-meta"><strong>Project Type:</strong> Academic Capstone Project</p>
+            <p class="project-meta"><strong>Focus:</strong> Hiking, maps, group coordination, and GPS navigation</p>
+            <p class="project-meta"><em>Note: The features above describe the planned project scope. Update this list to match the functions implemented in your final application.</em></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="container narrow">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2 class="section-title">Contact Me</h2>
+        <p>Thank you for visiting my portfolio. Feel free to reach me through my school email.</p>
+        <div class="contact-list">
+          <p><strong>Email:</strong> <a href="mailto:guian.latoza@wvsu.edu.ph">guian.latoza@wvsu.edu.ph</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Guian Latoza. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
